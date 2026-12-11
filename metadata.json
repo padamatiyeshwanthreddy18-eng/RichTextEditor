@@ -1,0 +1,6 @@
+{
+  "name": "Rich Text Editor — FE-057",
+  "description": "Standalone, XSS-safe Rich Text Editor component prototype built with React, TypeScript, Tiptap, DOMPurify, and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
